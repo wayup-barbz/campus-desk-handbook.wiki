@@ -6,3 +6,4 @@ Use this handbook to open the desk, check equipment and handle common problems.
 
 - [[First Shift]]
 - [[Troubleshooting]] 
+- [[Student Body]]
